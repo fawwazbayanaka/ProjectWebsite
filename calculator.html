@@ -1,0 +1,24 @@
+<body>
+  <h2>Penjumlahan dua angka</h2>
+
+  <input type="number" id="angka1"
+    placeholder="angka pertama">
+  <input type="number" id="angka2"
+    placeholder="angka kedua">
+  <button onclick="hitung()">Hitung</button>
+
+  <p>hasil: <span id="hasil"></span></p>
+
+  <script>
+    function hitung() {
+      let a =
+  document.getElementById("angka1").value;
+      let b =
+  document.getElementById("angka2").value;
+
+      let hasil = Number(a) + Number(b);
+      document.getElementById("hasil").innerText
+  = hasil;
+    }
+  </script>
+</body>
